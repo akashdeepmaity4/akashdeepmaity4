@@ -11,6 +11,11 @@
 Having started with Python, SQL, and full-stack web development, I have since expanded into core infrastructure i.e., Cloud Architecture, Linux fundamentals, Bash scripting, and system pipeline engineering. Core execution capabilities include designing end-to-end workflows, building full-stack Progressive Web Apps, and shaping user interfaces in Figma.
 </div>
 
+## Tech Stack -
+<div align='center'>
+<p><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,bash,c,git,github,docker,sqlite,mysql,markdown,vim,vercel,figma,flask,html,css" alt="Main Tech Stack"></a></p>
+</div>
+
 ## My Links -
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23fffdde.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iIzFBNDE5OCIgc3Ryb2tlPSIjRkZGRkUyIiBzdHJva2Utd2lkdGg9IjgiLz48L3N2Zz4=)](https://akashdeepmaity.vercel.app)
@@ -22,10 +27,6 @@ Having started with Python, SQL, and full-stack web development, I have since ex
 [![Instagram](https://img.shields.io/badge/Instagram-1048aa.svg?style=for-the-badge&logo=Instagram&logoColor=E4405F)](https://instagram.com/akashdeepmaity96)
 [![LeetCode](https://img.shields.io/badge/LeetCode-404040?style=for-the-badge&logo=leetcode&logoColor=orange)](https://leetcode.com/akashdeepmaity4)
 
-## Tech Stack -
-<div align='center'>
-<p><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,bash,c,git,github,docker,sqlite,mysql,markdown,vim,vercel,figma,flask,html,css" alt="Main Tech Stack"></a></p>
-</div>
 
 ## GitHub Stats -
 
