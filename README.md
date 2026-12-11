@@ -12,14 +12,15 @@ Having started with Python, SQL, and full-stack web development, I have since ex
 </div>
 
 ## My Links -
-[![PortFolio](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white))](https://akashdeepmaity.vercel.app)
-[![All Projects](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white))](https://akashdeepmaity.vercel.app/projects)
-[![Consumer Apps](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white))](https://boronsuite.vercel.app)
-[![Leetcode](https://img.shields.io/badge/LeetCode-404040?logo=Leetcode&logoColor=orange)](https://leetcode.com/akashdeepmaity4) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5.svg?logo=linkedIn&logoColor=white)](https://linkedin.com/in/akashdeepmaity96) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akashdeepmaity96@gmail.com) 
-[![Instagram](https://img.shields.io/badge/Instagram-1048aa.svg?logo=Instagram&logoColor=E4405F)](https://instagram.com/akashdeepmaity96)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23fffdde.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iIzFBNDE5OCIgc3Ryb2tlPSIjRkZGRkUyIiBzdHJva2Utd2lkdGg9IjgiLz48L3N2Zz4=)](https://akashdeepmaity.vercel.app)
+[![All projects](https://img.shields.io/badge/allProjects-%23cecece.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iIzFBNDE5OCIgc3Ryb2tlPSIjRkZGRkUyIiBzdHJva2Utd2lkdGg9IjgiLz48L3N2Zz4=)](https://akashdeepmaity.vercel.app/projects)
+[![Consumer Apps](https://img.shields.io/badge/BoronSuite-%23121212.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iI2UzYTAwNCIgc3Ryb2tlPSIjMTIxMjEyIiBzdHJva2Utd2lkdGg9IjgiLz48L3N2Zz4=)](https://boronsuite.vercel.app/projects)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzlNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc+)](https://linkedin.com/in/akashdeepmaity96)
+[![Threads](https://img.shields.io/badge/Threads-181818.svg?style=for-the-badge&logo=threads&logoColor=white)](https://threads.com/akashdeepmaity96) 
+[![email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akashdeepmaity96@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-1048aa.svg?style=for-the-badge&logo=Instagram&logoColor=E4405F)](https://instagram.com/akashdeepmaity96)
+[![LeetCode](https://img.shields.io/badge/LeetCode-404040?style=for-the-badge&logo=leetcode&logoColor=orange)](https://leetcode.com/akashdeepmaity4)
 
 ## Tech Stack -
 <div align='center'>
