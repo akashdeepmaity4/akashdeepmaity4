@@ -5,9 +5,11 @@
 </center>
 
 
-<div align='center'>
+<div align='justify'>
   <br>
-17 year old developer sitting at the intersection of AI, computer architecture, and cross-language inter-operability.
+
+17-year-old developer sitting at the intersection of AI, computer architecture, solutions engineering and pipelines and Automation. Focused on low-footprint software, local AI inference, and turning messy, unstructured data into queryable relational systems. I build tools that run reliably on constrained hardware without cloud bloat—combining low-level system mechanics (C, Bash, Linux) with rapid data and integration pipelines (Python, SQLite, MySQL, Docker).
+  
 Having started with Python, SQL, and full-stack web development, I have since expanded into core infrastructure i.e., Cloud Architecture, Linux fundamentals, Bash scripting, and system pipeline engineering. Core execution capabilities include designing end-to-end workflows, data pipelines, building full-stack Progressive Web Apps, while simultaneously shaping UI and UX.
 </div>
 
