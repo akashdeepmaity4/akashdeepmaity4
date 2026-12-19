@@ -8,7 +8,7 @@
 <div align='center'>
   <br>
 17 year old developer sitting at the intersection of AI, computer architecture, and cross-language inter-operability.
-Having started with Python, SQL, and full-stack web development, I have since expanded into core infrastructure i.e., Cloud Architecture, Linux fundamentals, Bash scripting, and system pipeline engineering. Core execution capabilities include designing end-to-end workflows, building full-stack Progressive Web Apps, and shaping user interfaces in Figma.
+Having started with Python, SQL, and full-stack web development, I have since expanded into core infrastructure i.e., Cloud Architecture, Linux fundamentals, Bash scripting, and system pipeline engineering. Core execution capabilities include designing end-to-end workflows, data pipelines, building full-stack Progressive Web Apps, while simultaneously shaping UI and UX.
 </div>
 
 ## Tech Stack -
