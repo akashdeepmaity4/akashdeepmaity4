@@ -8,9 +8,11 @@
 <div align='justify'>
   <br>
 
-17-year-old developer sitting at the intersection of AI, computer architecture, solutions engineering and pipelines and Automation. Focused on low-footprint software, local AI inference, and turning messy, unstructured data into queryable relational systems. I build tools that run reliably on constrained hardware without cloud bloat—combining low-level system mechanics (C, Bash, Linux) with rapid data and integration pipelines (Python, SQLite, MySQL, Docker).
-  
-Having started with Python, SQL, and full-stack web development, I have since expanded into core infrastructure i.e., Cloud Architecture, Linux fundamentals, Bash scripting, and system pipeline engineering. Core execution capabilities include designing end-to-end workflows, data pipelines, building full-stack Progressive Web Apps, while simultaneously shaping UI and UX.
+A 17-year-old developer working at the intersection of AI, Computer Architecture, Systems Programming, and solutions engineering. I build lightweight, reliable software that runs cleanly on constrained hardware; combining low-level system mechanics (C, Bash) with data pipelines, automation, and full-stack application development (Python, SQL, Docker, JavaScript). 
+
+Having started with Python, SQL, and web development, I've expanded into core infrastructure, local-first desktop runtimes, and automated data workflows. Today, my work spans designing end-to-end ingestion pipelines, packaging low-footprint cross-OS tools, and building full-stack Progressive Web Apps with clean, functional UI/UX.
+
+Every project of mine is backed by disciplined Git workflows, self-made Bash Scripts, Python-based Automated workflows, and data pipelines. Treating version control, atomic commits, and clean documentation as bare-minimum code hygiene, rather than an afterthought.
 </div>
 
 ## Tech Stack -
